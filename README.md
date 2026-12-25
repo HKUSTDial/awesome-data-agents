@@ -48,9 +48,9 @@
 
 ## Table of Contents
 
-- [🎯 Introduction](#introduction)
-- [🪜 Levels of Data Agents](#levels-of-data-agents) 
-- [📑 Paper List](#paper-list)
+- [🎯 Introduction](#-introduction)
+- [🪜 Levels of Data Agents](#-levels-of-data-agents) 
+- [📑 Paper List](#-paper-list)
   - [💬 L0-L1: From Manual Labor to Preliminary Assistance](#-l0-l1-from-manual-labor-to-preliminary-assistance)
     - [Data Management](#data-management)
     - [Data Preparation](#data-preparation)
@@ -69,7 +69,7 @@
 - [📚 Related Resources](#-related-resources)
   - [📦 Data Agent Benchmarks](#-data-agent-benchmarks)
   - [📖 Surveys and Tutorials](#-surveys-and-tutorials)
-- [🔬 Research Opportunites](#-research-opportunities)
+- [🔬 Research Opportunities](#-research-opportunities)
 - [📝 Recommend a Paper](#-recommend-a-paper)
 - [📮 Connect with Us](#-connect-with-us)
 
